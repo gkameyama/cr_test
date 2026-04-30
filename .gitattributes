@@ -1,0 +1,6 @@
+# テキストファイルは自動検出して LF に正規化
+* text=auto
+
+# Excel ファイルはバイナリ扱い（改行変換しない）
+*.xlsx binary
+*.xlsm binary

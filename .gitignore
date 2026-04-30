@@ -1,0 +1,8 @@
+# Backup files
+backup_*.*
+
+# User files
+prop_res.xlsx
+prop_res_after.xlsx
+prop_res_after0.xlsx
+prop_res_after1.xlsx
